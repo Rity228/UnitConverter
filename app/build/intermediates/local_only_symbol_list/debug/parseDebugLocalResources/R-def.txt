@@ -1,0 +1,20 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color primary
+color primary_dark
+drawable ic_launcher
+id btnClearHistory
+id btnCopy
+id btnEditRates
+id btnSaveHistory
+id btnSwap
+id editValue
+id listHistory
+id spinnerCategory
+id spinnerFrom
+id spinnerTo
+id textResult
+layout activity_main
+string app_name
+style Theme.UnitConverter
